@@ -1,0 +1,32 @@
+{
+  "name": "extractor-facturas",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "predev": "node scripts/copiar-modelos.mjs",
+    "dev": "vite",
+    "prebuild": "node scripts/copiar-modelos.mjs",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "evaluar": "node scripts/evaluar.ts datos/ocr datos/etiquetas.csv datos/errores.csv"
+  },
+  "dependencies": {
+    "@gutenye/ocr-browser": "^1.4.9",
+    "@gutenye/ocr-models": "^1.4.2",
+    "exceljs": "^4.4.0",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  }
+}
